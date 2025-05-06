@@ -3,9 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "react-router build",
-    "dev": "react-router dev",
-    "start": "react-router-serve ./build/server/index.js",
+    "build": "node init && react-router build",
+    "dev": "node init && react-router dev",
+    "start": "node init && react-router-serve ./build/server/index.js",
     "typecheck": "tsc --noEmit",
     "openapi:generate": "npx openapi-typescript@7.4.4",
     "upgrade:mantine": "npm install @mantine/core@latest @mantine/hooks@latest",
